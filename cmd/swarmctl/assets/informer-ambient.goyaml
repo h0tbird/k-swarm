@@ -97,8 +97,8 @@ spec:
           httpGet:
             path: /readyz
             port: 8081
-          initialDelaySeconds: 5
-          periodSeconds: 10
+          initialDelaySeconds: 1
+          periodSeconds: 2
         securityContext:
           allowPrivilegeEscalation: false
           capabilities:
